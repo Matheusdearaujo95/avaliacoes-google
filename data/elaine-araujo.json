@@ -1,13 +1,35 @@
 {
   "id": "elaine-araujo",
   "fonte": "business_profile",
-  "atualizadoEm": "2026-12-22T12:27:03.681Z",
+  "atualizadoEm": "2026-12-23T12:00:35.095Z",
   "nome": "Elaine Araújo - Nutricionista",
   "media": 5,
-  "total": 20,
+  "total": 22,
   "linkAvaliar": "https://search.google.com/local/writereview?placeid=ChIJ5UpPe34jGCERoEBFdtJF8GA",
   "linkMaps": "https://www.google.com/maps/place/?q=place_id:ChIJ5UpPe34jGCERoEBFdtJF8GA",
   "avaliacoes": [
+    {
+      "id": "AbFvOqnjZOCRQbq0906suSznb7HrOxTxb4nnlnPnk2wcSCyGVQxBCNOxd1JqxgShP4K8akCz16-bbA",
+      "autor": "Giu Liana",
+      "foto": "https://lh3.googleusercontent.com/a/ACg8ocJ26GCJ2yl9FrLQwvbf1klN084ZT7d4FLqvHZktYgLVlOz6gQ=s120-c-rp-mo-br100",
+      "linkAutor": null,
+      "estrelas": 5,
+      "texto": "Estou amando o acompanhamento com a diva Elaine 🩷🩷ela sabe oq faz!!😭🩷",
+      "data": "2026-12-22T18:46:42.936726Z",
+      "atualizada": "2026-12-22T18:46:42.936726Z",
+      "resposta": null
+    },
+    {
+      "id": "AbFvOqkIxCv5l1eGiM44988Y8QBOKYjKx2VitHlXJhx6Uy6lx0Esj_PqeksIeXdFf-nZgDwA6puxmw",
+      "autor": "Ilana Guedes",
+      "foto": "https://lh3.googleusercontent.com/a-/ALV-UjVio-JsPjf4eTnrjkl-Aj283auC0u0_7gdbPNqZkqJoaKec9h8=s120-c-rp-mo-br100",
+      "linkAutor": null,
+      "estrelas": 5,
+      "texto": "A Elaine me acompanha desde 2021 e, mesmo após algumas pausas, é sempre a profissional a quem escolho retornar. Seu atendimento é extremamente humano, acolhedor e personalizado, respeitando minhas preferências, dificuldades e rotina. Comecei o acompanhamento no Brasil e, agora, morando na Europa, ela me ajuda inclusive a adaptar minha alimentação aos produtos disponíveis nos supermercados daqui. É uma profissional completa, extremamente paciente e dedicada, que compartilha seu conhecimento com muita empatia e carinho. Sou imensamente grata por todos esses anos de acompanhamento e recomendo seu trabalho de olhos fechados a quem busca uma relação mais saudável e equilibrada com a alimentação!",
+      "data": "2026-12-22T18:12:54.906928Z",
+      "atualizada": "2026-12-22T18:12:54.906928Z",
+      "resposta": null
+    },
     {
       "id": "AbFvOqnZ38pLT6gFdsTVxHx1NvjMVi7qumz7aIatOiciIvgc7nJIL8WgGRgi-dpK0-sOCEzPHLkk",
       "autor": "Larissa Freitas",
